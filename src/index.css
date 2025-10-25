@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Анимкм */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: rotateY(''0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.btn-primary {
+  background: linear-gradient(90 deg, #007bff, #0056b3);
+  border: none;
+  transition: transfrom 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0. 0. 0.2);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #28a745, #1e7e34);
+  border: none;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.chat-message {
+  transition: all 0.3s ease;
+}
+
+.chat-message.new {
+  background: #e6f3ff;
+  animation: pulse 1s;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1)}
+}
+
+.video-container {
+  position: relative;
+  border-radius: 0px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.participant-card {
+  transform: transform 0.2s;
+}
+
+.participant-card:hover {
+  transform: translate(-2px);
+}
+
+.chat-toggle {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#root {
+  display: block;
+  min-height: 100vh;
+}
